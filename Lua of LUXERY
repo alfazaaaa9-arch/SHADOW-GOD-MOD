@@ -1510,7 +1510,7 @@ local function startShadowLuxuryHub()
 		createToggleCard(
 			healPage,
 			"AUTO HEAL SCRIPT",
-			"Status: Ready • Loads once (no duplicate lag)",
+			"Pastebin Tpi39g1e • Loads once (no duplicate lag)",
 			false,
 			function(enabled, setVisual, subLbl)
 				if not enabled then
@@ -1524,7 +1524,7 @@ local function startShadowLuxuryHub()
 				subLbl.Text = "Status: Loading..."
 				task.spawn(function()
 					local ok, err = pcall(function()
-						local fn = loadstring(game:HttpGet("https://pastebin.com/raw/6GqiPKMg"))
+						local fn = loadstring(game:HttpGet("https://pastebin.com/raw/Tpi39g1e"))
 						if fn then
 							fn()
 						end
