@@ -1510,7 +1510,7 @@ local function startShadowLuxuryHub()
 		createToggleCard(
 			healPage,
 			"AUTO HEAL SCRIPT",
-			"Pastebin Tpi39g1e • Loads once (no duplicate lag)",
+			"Loads once • Zero duplicate lag",
 			false,
 			function(enabled, setVisual, subLbl)
 				if not enabled then
@@ -1518,13 +1518,13 @@ local function startShadowLuxuryHub()
 					return
 				end
 				if autoHealLoaded then
-					subLbl.Text = "Status: Active (Already Loaded)"
+					subLbl.Text = "Status: Active"
 					return
 				end
 				subLbl.Text = "Status: Loading..."
 				task.spawn(function()
 					local ok, err = pcall(function()
-						local fn = loadstring(game:HttpGet("https://pastebin.com/raw/Tpi39g1e"))
+						local fn = loadstring(game:HttpGet("https://pastebin.com/raw/3qTTNEVM"))
 						if fn then
 							fn()
 						end
@@ -1532,7 +1532,7 @@ local function startShadowLuxuryHub()
 					if ok then
 						autoHealLoaded = true
 						if subLbl.Parent then
-							subLbl.Text = "Status: Active (Loaded)"
+							subLbl.Text = "Status: Active"
 						end
 					else
 						if subLbl.Parent then
@@ -2144,7 +2144,7 @@ local function startShadowLuxuryHub()
 		createToggleCard(
 			dupePage,
 			"DUPE MODE SCRIPT",
-			"Pastebin QZvA2bAX • Loads once (no duplicate lag)",
+			"Loads once • Zero duplicate lag",
 			false,
 			function(enabled, setVisual, subLbl)
 				if not enabled then
@@ -2152,7 +2152,7 @@ local function startShadowLuxuryHub()
 					return
 				end
 				if dupeLoaded then
-					subLbl.Text = "Status: Active (Already Loaded)"
+					subLbl.Text = "Status: Active"
 					return
 				end
 				subLbl.Text = "Status: Loading..."
@@ -2166,7 +2166,7 @@ local function startShadowLuxuryHub()
 					if ok then
 						dupeLoaded = true
 						if subLbl.Parent then
-							subLbl.Text = "Status: Active (Loaded)"
+							subLbl.Text = "Status: Active"
 						end
 					else
 						if subLbl.Parent then
@@ -2187,7 +2187,7 @@ local function startShadowLuxuryHub()
 		createToggleCard(
 			flyPage,
 			"SHADOW REMOTE FLY",
-			"GitHub Raw • Loads once (no duplicate lag)",
+			"Loads once • Zero duplicate lag",
 			false,
 			function(enabled, setVisual, subLbl)
 				if not enabled then
@@ -2195,7 +2195,7 @@ local function startShadowLuxuryHub()
 					return
 				end
 				if remoteFlyLoaded then
-					subLbl.Text = "Status: Active (Already Loaded)"
+					subLbl.Text = "Status: Active"
 					return
 				end
 				subLbl.Text = "Status: Loading Remote Fly..."
@@ -2210,7 +2210,7 @@ local function startShadowLuxuryHub()
 					if ok then
 						remoteFlyLoaded = true
 						if subLbl.Parent then
-							subLbl.Text = "Status: Active (Loaded)"
+							subLbl.Text = "Status: Active"
 						end
 					else
 						if subLbl.Parent then
@@ -2226,7 +2226,7 @@ local function startShadowLuxuryHub()
 		createToggleCard(
 			flyPage,
 			"SHADOW ESP",
-			"Pastebin Hu9RtHuV • Loads once",
+			"Player ESP • Loads once",
 			false,
 			function(enabled, setVisual, subLbl)
 				if not enabled then
@@ -2234,18 +2234,18 @@ local function startShadowLuxuryHub()
 					return
 				end
 				if shadowEspLoaded then
-					subLbl.Text = "Status: Active (Already Loaded)"
+					subLbl.Text = "Status: Active"
 					return
 				end
 				subLbl.Text = "Status: Loading ESP..."
 				task.spawn(function()
 					local ok, err = pcall(function()
-						loadstring(game:HttpGet("https://pastebin.com/raw/Hu9RtHuV"))()
+						loadstring(game:HttpGet("https://pastebin.com/raw/9AUqvsRG"))()
 					end)
 					if ok then
 						shadowEspLoaded = true
 						if subLbl.Parent then
-							subLbl.Text = "Status: Active (Loaded)"
+							subLbl.Text = "Status: Active"
 						end
 					else
 						if subLbl.Parent then
